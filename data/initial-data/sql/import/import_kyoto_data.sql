@@ -1,0 +1,10 @@
+\copy area("id","name","kana","pref_id","lat","lng","is_stopped") from ../../data/kyoto/area.csv with csv header;
+\copy city("id","name","pref_id","priority","lat","lng","is_trading_area","is_stopped") from ../../data/kyoto/city.csv with csv header;
+\copy city_area("id","city_id","area_id","is_stopped") from ../../data/kyoto/city_area.csv with csv header;
+\copy city_elementary_school("id","city_id","school_id","is_stopped") from ../../data/kyoto/city_elementary_school.csv with csv header;
+\copy city_junior_high_school("id","city_id","school_id","is_stopped") from ../../data/kyoto/city_junior_high_school.csv with csv header;
+\copy elementary_school("id","pref_id","name","kana","lat","lng","is_stopped") from ../../data/kyoto/elementary_school.csv with csv header;
+\copy junior_high_school("id","pref_id","name","kana","lat","lng","is_stopped") from ../../data/kyoto/junior_high_school.csv with csv header;
+\copy postal_code("pref_id","city_id","postal_code","pref_kana","city_kana","town_kana","pref_name","city_name","town_name") from ../../data/kyoto/postal_code.csv with csv header;
+\copy railway("id","name","short_name","priority","is_trading","is_stopped") from ../../data/kyoto/railway.csv with csv header;
+\copy station("id","railway_id","name","priority","is_trading","is_stopped") from ../../data/kyoto/station.csv with csv header;
