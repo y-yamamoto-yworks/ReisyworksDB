@@ -1,30 +1,29 @@
-**1. About Reisyworks**
+1. About Reisyworks
+Reisyworks is a suite of systems for registering and managing property information in the real estate sales industry. It is primarily intended for real estate sales agencies and agents (both corporations and individuals) to manage their property data.
 
-Reisyworks is the collective name for a suite of systems designed to register and manage property information in the real estate sales industry. It is primarily intended for use by real estate sales businesses (both corporate and individual) to manage property information.
+Reisyworks consists of multiple projects, including ReisyworksDB (a database setup project) and ReisyworksMGR (a property sales data management project).
 
-Reisyworks consists of multiple projects, including ReisyworksDB (database construction project) and ReisyworksMGR (sales property information data management project).
+A Docker test environment is also available to try it out:
 
-**2. About ReisyworksDB (Database Construction Project)**
+[https://github.com/y-yamamoto-yworks/Reisyworks-Docker](https://github.com/y-yamamoto-yworks/Reisyworks-Docker)
 
-ReisyworksDB is a project for building and managing the Reisyworks database. It uses PostgreSQL as its DBMS. Changes to the Reisyworks database, such as adding new fields, are also performed using ReisyworksDB.
+2. About ReisyworksDB (Database Setup Project)
+ReisyworksDB is a project for building and managing the Reisyworks database. It uses PostgreSQL as its DBMS. Changes to the Reisyworks database, such as adding fields, are also managed through ReisyworksDB.
+3. About the ReisyworksDB License
+The source code and table design of this software are copyrighted by Yasuhiro Yamamoto and may be used under the terms of the AGPLv3 with an additional exception clause.
 
-**3. About the ReisyworksDB License**
+* **Operation and direct modification by end users (no disclosure required):**
+End users such as property management companies and self-managing owners (whether individuals, corporations, or organizations) who directly operate or modify this program themselves—without outsourcing to an external party—for their own business or activities, operating their own website, or providing information or services to their own customers or users are exempt from the source code disclosure requirement under Section 13 of the AGPLv3. Feel free to use it with peace of mind.
+* **Outsourced modification and operation by contractors, system integrators, etc. (disclosure required):**
+If a third party—such as a software development company, contractor, system integrator, or freelancer—modifies, builds, or operates this program on behalf of an end user (including contract development, outsourcing, setup/deployment services, feature additions, or maintenance), the exception does not apply, and the source code disclosure requirement under the AGPLv3 remains in effect.
+* **Managed / SaaS offerings of this program (disclosure required):**
+If this program itself (or a substantially equivalent hosting, SaaS, PaaS, or managed service) is provided or resold as a service to third parties, the exception does not apply, and the source code disclosure requirement under the AGPLv3 remains in effect.
 
-The source code and table designs of this software are copyrighted works of Yasuhiro Yamamoto and may be used under the terms of the AGPLv3 (with an additional exception clause).
+*Note: In cases where the disclosure requirement applies, you must obtain a separate commercial license from the copyright holder to be exempt from disclosing the source code.*
 
-* **Direct operation and modification by end users (no disclosure obligation):**
-If an end user—such as a property management company or a self-managing property owner (whether an individual, corporation, or organization)—directly operates or modifies this program themselves without outsourcing to an external party, for the purpose of their own business or activities, operating their own website, or providing information or services to their own customers or users, they are exempt from the source code disclosure obligation under Section 13 of the AGPLv3. You may use it with confidence.
-* **Contracted modification and operation by third-party vendors, systems integrators, etc. (disclosure obligation applies):**
-If a third party—such as a software development company, contractor, systems integrator, or freelancer—modifies, builds, or operates this program on behalf of an end user under commission (including contract work, outsourcing, setup/deployment services, feature additions, maintenance, etc.), the exception clause does not apply, and the source code disclosure obligation applies in accordance with the AGPLv3.
-* **Providing this program as a managed service / SaaS (disclosure obligation applies):**
-If this program itself (or substantially equivalent hosting, SaaS, PaaS, or managed services) is provided or resold as a service to third parties, the exception clause does not apply, and the source code disclosure obligation applies in accordance with the AGPLv3.
+For details and the official terms, please refer to the `LICENSE` file.
 
-*Note: In the cases above where disclosure obligations apply, you must obtain a separate commercial license from the copyright holder to be exempt from the source code disclosure obligation.*
-
-Please refer to the `LICENSE` file for full details and the official terms.
-
-**4. Operating Environment**
-
+4. Operating Environment
 The development environment is as follows:
 
 * OS: Ubuntu 24.04

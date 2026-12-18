@@ -3,6 +3,9 @@ Reisyworks（レイジーワークス）は売買不動産業において、物�
 
 ReisyworksはReisyworksDB（データベース構築プロジェクト）、ReisyworksMGR（売買物件情報データ管理プロジェクト）など複数のプロジェクトから構成されています。
 
+動作の確認ができるDockerのテスト環境もご用意しています。
+https://github.com/y-yamamoto-yworks/Reisyworks-Docker
+
 2.ReisyworksDB（データベース構築プロジェクト）について
 ReisyworksDBはReisyworksのデータベースを構築、管理するためのプロジェクトです。DBMSにはPostgreSQLを使用します。Reisyworksのデータベースへの項目追加等の変更もReisyworksDBを利用します。
 
