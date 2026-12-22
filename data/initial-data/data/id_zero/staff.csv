@@ -1,2 +1,2 @@
-"id","department_id","first_name","last_name","priority","created_at","is_stopped","is_deleted"
-"0","0","未入力","不明","999999","2026-01-01 12:00:00","TRUE","FALSE"
+"id","department_id","first_name","last_name","priority","is_publish_web","created_at","is_stopped","is_deleted"
+"0","0","未入力","不明","999999","FALSE","2026-01-01 12:00:00","TRUE","FALSE"

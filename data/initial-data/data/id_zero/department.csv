@@ -1,2 +1,2 @@
-"id","department_name","priority","created_at","is_stopped","is_deleted"
-"0","不明","99999","2026-01-01 12:00:00","TRUE","FALSE"
+"id","department_name","priority","is_publish_web","created_at","is_stopped","is_deleted"
+"0","不明","99999","FALSE","2026-01-01 12:00:00","TRUE","FALSE"
